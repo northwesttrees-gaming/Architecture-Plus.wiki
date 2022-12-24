@@ -48,8 +48,11 @@ Used for block placement and valid placement conditions.
 
 ***
 
-### architecture_plus:valid/wall/corner/bottom
+### Valid Wall Corner Bottom
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/corner/bottom
   
 **Changes:**
 - Added in 2.0.0
@@ -60,8 +63,11 @@ Used for block placement and valid placement conditions.
 
 ***
 
-### architecture_plus:valid/wall/corner/middle
+### Valid Wall Corner Middle
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/corner/middle
   
 **Changes:**
 - Added in 2.0.0
@@ -72,8 +78,11 @@ Used for block placement and valid placement conditions.
 
 ***
 
-### architecture_plus:valid/wall/corner/top
+### Valid Wall Corner Top
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/corner/top
   
 **Changes:**
 - Added in 2.0.0
@@ -84,8 +93,11 @@ Used for block placement and valid placement conditions.
 
 ***
 
-### architecture_plus:valid/wall/small_window/bottom
+### Valid Wall Small Window Bottom
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/small_window/bottom
   
 **Changes:**
 - Added in 2.0.0
@@ -96,8 +108,11 @@ Used for block placement and valid placement conditions.
 
 ***
 
-### architecture_plus:valid/wall/small_window/middle
+### Valid Wall Small Window Middle
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/small_window/middle
   
 **Changes:**
 - Added in 2.0.0
@@ -108,8 +123,11 @@ Used for block placement and valid placement conditions.
 
 ***
 
-### architecture_plus:valid/wall/small_window/top
+### Valid Wall Small Window Top
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/small_window/top
   
 **Changes:**
 - Added in 2.0.0
@@ -121,8 +139,11 @@ Used for block placement and valid placement conditions.
 ***
 
 # Items
-### architecture_plus:insulation
-A way to add support for custom insulation items.
+### Insulation
+Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:insulation
   
 **Changes:**
 - Added in 2.0.0
