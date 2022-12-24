@@ -11,7 +11,9 @@ Used for block placement and valid placement conditions.
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 ### architecture_plus:valid/wall/basic/middle
 Used for block placement and valid placement conditions.
@@ -21,7 +23,9 @@ Used for block placement and valid placement conditions.
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 ### architecture_plus:valid/wall/basic/top
 Used for block placement and valid placement conditions.
@@ -31,17 +35,21 @@ Used for block placement and valid placement conditions.
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 ### architecture_plus:valid/wall/corner/bottom
 Used for block placement and valid placement conditions.
   
-#### Changes:
+**Changes:**
 - Added in 2.0.0
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 ### architecture_plus:valid/wall/corner/middle
 Used for block placement and valid placement conditions.
@@ -51,7 +59,9 @@ Used for block placement and valid placement conditions.
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 ### architecture_plus:valid/wall/corner/top
 Used for block placement and valid placement conditions.
@@ -61,7 +71,9 @@ Used for block placement and valid placement conditions.
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 ### architecture_plus:valid/wall/small_window/bottom
 Used for block placement and valid placement conditions.
@@ -71,7 +83,9 @@ Used for block placement and valid placement conditions.
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 ### architecture_plus:valid/wall/small_window/middle
 Used for block placement and valid placement conditions.
@@ -81,7 +95,9 @@ Used for block placement and valid placement conditions.
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 ### architecture_plus:valid/wall/small_window/top
 Used for block placement and valid placement conditions.
@@ -91,7 +107,9 @@ Used for block placement and valid placement conditions.
   
 **Tags Support:**
 - [x] Blocks
-- [] Items
+- [ ] Items
+
+***
 
 # Items
 ### architecture_plus:insulation
