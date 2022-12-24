@@ -3,8 +3,11 @@ CMS tags are used for adding support for other mods so expansion of the mod can 
 
 # Blocks
 ## Valid Placement Tags
-### architecture_plus:valid/wall/basic/bottom
+### Valid Wall Basic Bottom
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/basic/bottom
   
 **Changes:**
 - Added in 2.0.0
@@ -15,8 +18,11 @@ Used for block placement and valid placement conditions.
 
 ***
 
-### architecture_plus:valid/wall/basic/middle
+### Valid Wall Basic Middle
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/basic/middle
   
 **Changes:**
 - Added in 2.0.0
@@ -27,8 +33,11 @@ Used for block placement and valid placement conditions.
 
 ***
 
-### architecture_plus:valid/wall/basic/top
+### Valid Wall Basic Top
 Used for block placement and valid placement conditions.
+  
+**Tag:**
+- architecture_plus:valid/wall/basic/top
   
 **Changes:**
 - Added in 2.0.0
